@@ -13,4 +13,4 @@ I then went back and revoked access to the hard coded keys I was using to connec
 
 NOTE: Currently I am only uploading a single file to BLOB storage.  If we decide to go with file(which makes sense), I can easily use the same Python libraries to use Azure File Storage instead. 
 
-### I'm assuming I need to edit the script to upload all new files and probably ignore replacing files?  This I'm not sure on and will follow up in class today and edit this accordingly.
+### I'm assuming I need to edit the script to upload all new files and probably ignore replacing files?  This I'm not sure on this and will follow up in class today and edit the script accordingly.
