@@ -1,4 +1,8 @@
 # Created Travis CI pipeline to Azure Storage
+
+## Time Est. : ~5 hours
+## Time Actual: ~12 hours
+
 I connected Travis CI to [a repo on my personal github](https://github.com/cjshaw/cloud-prac-storage-2349).  My process to start was a little all over the place.  I'd never personally done this and there's not consistent documentation on connecting to Azure except for Azure Web Apps.
 
 I found some of the "official" Azure python libraries on [github.com/azure](https://github.com/Azure/azure-storage-python) that would hook into Travis CI but the setup.py wasn't available in the root.  I wasn't sure how to point Travis CI to the particular folder in the .travis.yml so I ended up using another library that added more functionality and used the same libraries at [github.com/Azure/azure-multiapi-storage-python](github.com/Azure/azure-multiapi-storage-python) where the setup.py was exposed in the root.
