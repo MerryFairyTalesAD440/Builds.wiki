@@ -11,6 +11,6 @@ Once I was able to install the azure libraries, I found a [quick start guide on 
 
 I then went back and revoked access to the hard coded keys I was using to connect to Azure storage.  I then hid the username and access key in Travis CI environmental variables and edited the [.travis.yml](https://github.com/cjshaw/cloud-prac-storage-2349/blob/master/.travis.yml) accordingly.
 
-NOTE: Currently I am only uploading a single file to BLOB storage.  If we decide to go with file(which makes sense), I can easily use the same Python libraries to use Azure File Storage instead. 
+### NOTE: Currently I am only uploading a single file to BLOB storage.  If we decide to go with file(which makes sense), I can easily use the same Python libraries to use Azure File Storage instead. 
 
-### I'm assuming I need to edit the script to upload all new files and probably ignore replacing files?  This I'm not sure on this and will follow up in class today and edit the script accordingly.
+### Likewise, I'm assuming I need to edit the script to upload all new files and probably ignore replacing files?  This I'm not sure on this and will follow up in class today and edit the script accordingly.
