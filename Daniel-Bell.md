@@ -2,5 +2,5 @@
 
 Each repo has two continuous branches master and development. Feature branches will be added as new ones are worked on, and should be named succinctly. 
 
-![branch structure graphic](https://imgur.com/A4Br3HE)
+![](https://leanpub.com/site_images/git-flow/git-workflow-release-cycle-2feature.png)
 
