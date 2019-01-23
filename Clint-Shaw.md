@@ -1,4 +1,7 @@
+
 # Created Travis CI pipeline to Azure Storage
+
+# Create Travis pipeline to upload to azure storage. 
 
 ## Time Est. : ~5 hours
 ## Time Actual: ~12 hours
