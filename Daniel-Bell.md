@@ -4,3 +4,4 @@ Each repo has two continuous branches master and development. Feature branches w
 
 ![](https://leanpub.com/site_images/git-flow/git-workflow-release-cycle-2feature.png)
 
+Before you push your code to a branch above, such as from a feature to dev, be sure to pull down the dev branch changes first. Make sure your your code is ready to be added without issue!
