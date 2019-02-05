@@ -1,3 +1,3 @@
 ## Travis YML
 
-![snip](https://imgur.com/qnNJWsX)
+https://imgur.com/qnNJWsX
