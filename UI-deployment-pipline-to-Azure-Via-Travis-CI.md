@@ -1,12 +1,3 @@
 ## Travis YML
 
-    language: node_js
-    node_js: stable
-    sudo: required
-    dist: trusty
-    install:
-          - npm cache verify
-          - npm install
-    script:
-          - npm run test:unit
-          - node upload.js
+![](https://imgur.com/a/o8KDxLz)
