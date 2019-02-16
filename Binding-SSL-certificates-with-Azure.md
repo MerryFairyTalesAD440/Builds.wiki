@@ -16,11 +16,9 @@ This is a link that will issue you a free certificate and key:
 
 https://certbot.eff.org/
 
-Tutorial (For Azure users):
+Tutorial (For Azure users): First things first ensure that your Azure application has the proper app service plan.  **You must choose a service plan that allows server name indication!**
 
-First things first ensure that your Azure application has the proper app service plan.  **You must choose a service plan that allows server name indication!**
-
-Second you will need a custom domain, you can purchase one from a site like Godaddy or chances are if you are reading this article, you have a spare one in a drawer some where.  Once you have your custom domain you must configure it  
+Second you will need a custom domain, you can purchase one from a site like Godaddy or chances are, if you are reading this article, you have a spare one in a drawer some where.  Once you have your custom domain you must delegate your domain to Azure.  Why?  Your domains DNS settings are currently stored on the website hosting your domain, for simplicity it is better to delegate your domain to Azure so that you can create a custom DNS (within Azure) and have all of your configurations in one spot.  As opposed to having to visit your third party hosting site to configure your DNS settings.  See this [link]( Delegate a domain to Azure DNS)    
 
 In our instance the objective is to bind the SSL certificate to the endpoint of the function that will transfer data from an authorized admin to the back end database that stores the files in Azure.  This will ensure that the data is secure during the transfer process and that no malicious parties are attempting to access our data on either end.  First we will need to create a function in Azure, in production this would be the primary function for transferring the data.  Here is an example function:
 
