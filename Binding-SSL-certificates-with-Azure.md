@@ -23,7 +23,12 @@ Second you will need a custom domain, you can purchase one from a site like Goda
 
 **Note:** you will now also have to create a DNS zone in Azure.  See this [link](https://docs.microsoft.com/en-us/azure/dns/dns-getstarted-portal) for information on how to create a DNS zone.
 
-Now that you have a custom domain and a DNS zone configured within Azure **and** your custom domain has been delegated to your DNS zone within Azure (whew!) we can move on.      
+Now that you have a custom domain and a DNS zone configured within Azure **and** your custom domain has been delegated to your DNS zone within Azure (whew!) we can move on.  The next step is to find a site that will issue you a certificate, let use this one:
+
+https://certbot.eff.org/
+
+So now we will need a service principal.  This is done through the Azure portal.  Select Active Directory then select the directory you want to use, once there select "new Application registration" (assuming you haven't registered your application already).  Here in the name field call your application whatever you like, this will also become the name of your service principal.  Select your application type (web app/api more than likely) in the sign on URL field put the base URL of your application, if you do not require a Sign on URL put any URL that is unlikely to be the same as other people's apps or other apps in your Portal.
+     
 
 In our instance the objective is to bind the SSL certificate to the endpoint of the function that will transfer data from an authorized admin to the back end database that stores the files in Azure.  This will ensure that the data is secure during the transfer process and that no malicious parties are attempting to access our data on either end.  First we will need to create a function in Azure, in production this would be the primary function for transferring the data.  Here is an example function:
 
