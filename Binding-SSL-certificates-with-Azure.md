@@ -33,22 +33,27 @@ Now that we have a service principal we need to need to locate our client ID/app
 
 Now you will need to grant permission to your service principal, think of it as a user that essentially anyone can use the login into a portion of your app.  To do this locate your APP service and select access, under the users icon in the top right click add and select contributor.  Now add the user from the service principal to this role, you can do this by searching for users and using the service principal name in the search field.  
 
-The next step will assume you are using an SSL from letsencrypt, you will need to install the site extension for letsencrypt this can be done one of two ways, you can locate the extensions sub section from the left hand menu or you can access the inner working of your app via KUDU.  We will not discuss KUDU in this instance but if your are curious see [here](https://blogs.msdn.microsoft.com/benjaminperkins/2017/11/08/how-to-access-kudu-scm-for-an-azure-app-service-environment-ase/).  Once you are in the extensions sub section locate two extensions, the Azure Let's encrypt and the Azure Let's Encrypt (no web jobs).  Add both of those to your extensions.        
+The next step will assume you are using an SSL from letsencrypt, you will need to install the site extension for letsencrypt this can be done one of two ways, you can locate the extensions sub section from the left hand menu or you can access the inner working of your app via KUDU.  We will not discuss KUDU in this instance but if your are curious see [here](https://blogs.msdn.microsoft.com/benjaminperkins/2017/11/08/how-to-access-kudu-scm-for-an-azure-app-service-environment-ase/).  Once you are in the extensions sub section locate two extensions, the Azure Let's encrypt and the Azure Let's Encrypt (no web jobs).  Add both of those to your extensions.
 
-In our instance the objective is to bind the SSL certificate to the endpoint of the function that will transfer data from an authorized admin to the back end database that stores the files in Azure.  This will ensure that the data is secure during the transfer process and that no malicious parties are attempting to access our data on either end.  First we will need to create a function in Azure, in production this would be the primary function for transferring the data.  Here is an example function:
+Now you can enter your information to bind the SSL to your application, you will need the following information from your Azure portal:
 
-   ![](https://portal.azure.com/#blade/WebsitesExtension/FunctionsIFrameBlade/id/%2Fsubscriptions%2F9f4dcf43-aa06-457b-b975-f0216baef20d%2FresourceGroups%2Fad440-api-dev-rg%2Fproviders%2FMicrosoft.Web%2Fsites%2Fad440devfunction)
+Tenant - is the tenant name of the Azure AD that the service principal was created in, e.g. yourdomain.onmicrosoft.com
 
-During the configuration of the function you will need to create two things, one a custom domain with SSL binding and two, an valid .pfx file (the certificate).  This certificate can be configured in the SSL certificates section of your function (note: you must have configured this setting properly during the initial creation of the function).  Your custom domain is where your content is being hosted, when someone requests data from your site their (browser?) will ask for a valid approved certificate from your domain.  From Azure documentation:
+SubscriptionId - You can find it here https://portal.azure.com/#blade/Microsoft_Azure_Billing/SubscriptionsBlade
 
-_Bindings let you specify which certificate to use when responding to requests to a specific hostname over HTTPS. SSL Binding requires valid private certificate (.pfx) issued for the specific hostname._ 
+ClientId - This is the Application Id of your service principal 
+ 
+ClientSecret - This is the key you saved from earlier
+ 
+ResourceGroupName - The name of the resource group that the function or application resides in.
 
-In order to complete this step you must register your Azure application with AzureAD.  See this link:
+ServicePlanResourceGroupName - Name of the resource group that the service is located in
 
-https://docs.microsoft.com/en-us/azure/active-directory/develop/howto-create-service-principal-portal
+Update Application Settings - set this to True
+        
+You will enter this information in the site extension configuration settings, once all of the information is entered and is correct you can now bind your certificate.  Go to your custom domain (that you registered previously) and you should have an option to create and then (automatically) bind the SSL to the domain of your choosing!
 
-A summary:
 
-You must first have an application to register, then you register the application with Azure by selecting App registrations>New application registration.  You will notice next to new application registration there is an option to configure endpoints as well.  This is where we would tie the registration to the endpoint of our data retrieval function previously discussed.  You would then assign that function (application) a role via Azure Active directory.  This would give the function the appropriate permissions to access data from other Azure RGs and, if you configured everything correctly, would also ensure secure data transfer via HTTPS via the certificate that you generated and bound to the same function that you just gave permissions.   
+
 
 ____ 
