@@ -7,7 +7,11 @@ It took almost an hour to figure out where to find the credentials needed for th
 
 Here are the specifics of the travis.yml file for **our** use case:
 
-Language - This is the language of the environment that your Travis build will deploy in, see the [Travis documentation](https://docs.travis-ci.com/user/languages/) for a list of supported languages.  If your language is not supported you can use the generic or minimal option.  
+Language - This is the language of the environment that your Travis build will deploy in, see the [Travis documentation](https://docs.travis-ci.com/user/languages/) for a list of supported languages.  If your language is not supported you can use the generic or minimal option. 
+
+Services - By default Travis will not deploy any services to conserve RAM, you must manually tell it what services to deploy **if you need them** they are not required.  In our case it was necessary to place docker as a service we need running in conjunction with our Travis deployment.
+
+ 
 
 
  
