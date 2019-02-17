@@ -17,7 +17,7 @@ Here are the specifics of the travis.yml file for **our** use case:
 
 * Add ons - This is one way to install packages for our build (as you would in a linux CLI).  There are many options you can configure here.  APT sets the repository for your build in our case we specified the packages sources with the line
 
-_ sourceline: deb [arch=amd64] https://packages.microsoft.com/repos/microsoft-ubuntu-trusty-prod trusty main
+_sourceline: deb [arch=amd64] https://packages.microsoft.com/repos/microsoft-ubuntu-trusty-prod trusty main
      key_url: https://packages.microsoft.com/keys/microsoft.asc_ 
 
 We then use **Packages** to install simple packages that do not require a source link
