@@ -2,7 +2,7 @@
 
 ![](https://i.imgur.com/jUyDYM6.jpg)
 
-I have configured a UI branch to run tests on Travis CI and create a production build of the vue site. I am working on getting it to upload those build files to an azure blob storage container.
+I have configured a UI branch to run tests on Travis CI and create a production build of the vue site. Afterward Travis CI uploads the files to an azure storage blob storage container that can be accessed as a static website.
 
 ## Travis Ci Output
 
@@ -86,8 +86,6 @@ Blobs in "$web" container:
  - index.html
  - js/app.3fc01bea.js
  - js/app.3fc01bea.js.map
- - js/app.93674a32.js
- - js/app.93674a32.js.map
  - js/chunk-vendors.32b928ee.js
  - js/chunk-vendors.32b928ee.js.map
 Done
