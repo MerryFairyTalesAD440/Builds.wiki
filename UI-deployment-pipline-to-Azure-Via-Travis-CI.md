@@ -6,6 +6,8 @@ I have configured a UI branch to run tests on Travis CI and create a production 
 
 ## Travis Ci Output
 
+The following is the output I receive when running a build of the code through Travis CI. It first installs node and npm. Once that is done it verifies the cache, and then installs all the build dependencies. Once it is ready it will run the Jest test we have setup. If successful Travis CI will then create a production version of the site files using the built in vue script 'npm run build'. This creates a folder called 'dist' in the project directory. Once this is prepared it will run upload.js to establish a connection to the azure storage API and then find and upload all files in the 'dist' directory to the '$web' container on my storage account.
+
 ```
 Setting environment variables from repository settings
 $ export ACCOUNT_KEY_DEV=[secure]
@@ -97,9 +99,7 @@ Done. Your build exited with 0.
 
 ![](https://imgur.com/Z6uwbXM.jpg)
 
-Using the Azure storage tools I have deployed a production build of the vueStarter branch from a local version of the files. This gives me the idea of how the deployment should look on the storage blob. 
-
-You can access the site I have deployed here:
+Currently I am having some difficulty getting the files to render as a site this way. When deployed from Visual Studio Code using the azure storage extension it will render as a website, but the blob storage looks pretty identical to me. After discussing this issue with the team it looks like I may need to manipulate a content type property when I upload the blobs but I am still unsure on how to go about that exactly.   
 
 https://1boxtempbe5zic7cgmi2i.z5.web.core.windows.net/
 
