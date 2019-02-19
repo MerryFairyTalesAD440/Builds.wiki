@@ -11,6 +11,7 @@ Three main methods for authentication with Key Vault:
 2. Using Service Principal and Certificate
 3. Using Service Principal and Secret(not preferred option) 
 
+https://docs.microsoft.com/en-us/azure/key-vault/quick-create-portal
 Can set and retrieve secrets using CLI, Powershell, Portal, .NET, and Node.js.
 
 https://docs.microsoft.com/en-us/azure/key-vault/key-vault-group-permissions-for-apps
