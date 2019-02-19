@@ -14,7 +14,7 @@ You can access the site I have deployed here:
 
 https://1boxtempbe5zic7cgmi2i.z5.web.core.windows.net/
 
-'''
+```
 Worker information
 hostname: 6a973942-e73b-427f-b0da-5bc1f3cb0f51@1.production-1-worker-com-gce-dhzm
 version: v6.2.0 https://github.com/travis-ci/worker/tree/5e5476e01646095f48eec13196fdb3faf8f5cbf7
@@ -501,4 +501,4 @@ Blobs in "$web" container:
 Done
 The command "node upload.js" exited with 0.
 Done. Your build exited with 0.
-'''
+```
