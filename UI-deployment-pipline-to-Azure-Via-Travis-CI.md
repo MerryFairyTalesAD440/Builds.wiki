@@ -99,8 +99,9 @@ Done. Your build exited with 0.
 
 ![](https://imgur.com/Z6uwbXM.jpg)
 
-Currently I am having some difficulty getting the files to render as a site this way. When deployed from Visual Studio Code using the azure storage extension it will render as a website, but the blob storage looks pretty identical to me. After discussing this issue with the team it looks like I may need to manipulate a content type property when I upload the blobs but I am still unsure on how to go about that exactly.   
+This is what the blobs look like on Azure storage. You can view the live site here:
 
 deployment site: https://1boxtempbe5zic7cgmi2i.z5.web.core.windows.net/
 
+Time spent: 30 Hours
 
