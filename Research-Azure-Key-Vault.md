@@ -17,4 +17,4 @@ https://docs.microsoft.com/en-us/azure/key-vault/key-vault-group-permissions-for
 Access to Key vault can be given to AAD groups.
 
 https://docs.microsoft.com/en-us/azure/key-vault/key-vault-key-rotation-log-monitoring
-The provided link is for a further along after a Key Vault is set up with the proper authorization and app access.
+The provided link is for further along after a Key Vault is set up with the proper authorization and app access.
