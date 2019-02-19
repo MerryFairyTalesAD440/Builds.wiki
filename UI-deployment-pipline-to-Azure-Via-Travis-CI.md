@@ -103,5 +103,5 @@ This is what the blobs look like on Azure storage. You can view the live site he
 
 deployment site: https://1boxtempbe5zic7cgmi2i.z5.web.core.windows.net/
 
-Time spent: 30 Hours
+Time spent: 24 Hours
 
