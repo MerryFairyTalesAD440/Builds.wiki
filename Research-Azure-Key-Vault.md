@@ -14,8 +14,8 @@ Three main methods for authentication with Key Vault:
 https://docs.microsoft.com/en-us/azure/key-vault/quick-create-portal
 Can set and retrieve secrets using CLI, Powershell, Portal, .NET, and Node.js.
 Once you have permission to access the Key Vault, you can use the following commands in Azure CLI to set a key and check its value:
-az keyvault secret set --vault-name "<YourKeyVaultName>" --name "AppSecret" --value "MySecret"
-az keyvault secret show --name "AppSecret" --vault-name "<YourKeyVaultName>"
+az keyvault secret set --vault-name "Contoso-Vault2" --name "ExamplePassword" --value "hVFkk965BuUv"
+az keyvault secret show --name "ExamplePassword" --vault-name "Contoso-Vault2"
 
 https://docs.microsoft.com/en-us/azure/key-vault/key-vault-group-permissions-for-apps
 Access to Key vault can be given to AAD groups.
