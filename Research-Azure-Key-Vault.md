@@ -20,5 +20,8 @@ Once you have permission to access the Key Vault, you can use the following comm
 https://docs.microsoft.com/en-us/azure/key-vault/key-vault-group-permissions-for-apps
 Access to Key vault can be given to AAD groups.
 
+https://docs.microsoft.com/en-us/azure/key-vault/tutorial-net-create-vault-azure-web-app#open-and-edit-the-solution
+The above link shows example code to have in a webapp to retrieve secrets.
+
 https://docs.microsoft.com/en-us/azure/key-vault/key-vault-key-rotation-log-monitoring
 The provided link is for further along after a Key Vault is set up with the proper authorization and app access.
