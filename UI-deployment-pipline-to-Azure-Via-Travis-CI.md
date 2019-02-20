@@ -99,7 +99,9 @@ Done. Your build exited with 0.
 
 This is what the blobs look like on Azure storage. You can view the live site here:
 
-deployment site: https://1boxtempbe5zic7cgmi2i.z5.web.core.windows.net/
+Deployment Site: https://1boxtempbe5zic7cgmi2i.z5.web.core.windows.net/
+
+My Branch: https://github.com/MerryFairyTalesAD440/UX-UI/tree/vueStarter
 
 Time spent: 24 Hours
 
