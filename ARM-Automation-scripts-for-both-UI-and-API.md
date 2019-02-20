@@ -10,7 +10,9 @@ I followed some of what we did in class and used the videos on canvas as referen
 
 I ran into some problems with my template as I was editing and found that `-Debug` in the powershell script invaluable because the default invalid template messages aren't very good and locating the problem.
 
-I encountered a bug that if one of the parameters is `name` when you spin up a function app that is actually already taken so it asks you to enter a `nameFromTemplate` meaning it just wants you to rename your name in powershell.  To get around this I had to rename that key to apiname in the parameters.
+I encountered a bug that if one of the parameters is `name` when you spin up a function app that is actually already taken so it asks you to enter a `nameFromTemplate` meaning it just wants you to rename your name in powershell.  To get around this I had to rename that key to apiname in the parameters. 
+Below is a link to this bug/issue on github.
+(https://github.com/Azure/azure-powershell/issues/2278)
 
 I am still currently using the parameters file and fixed the location issues that Toddy had brought up in our code review on the off week.  I need to spend more time with these to really get a better idea of how everything interacts.
 
