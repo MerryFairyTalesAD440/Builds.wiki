@@ -20,3 +20,8 @@ at your disposal an Azure Automation account and we’ll be ready to move on.
 This script can also be deployed automatically. 
 
 here is the link: https://www.powershellgallery.com/packages/GetSSL-LetsEncrypt/1.4.3/
+
+
+[Here](http://encamina.com/articulos_tecnicos/english/How_to_generate_Lets_Encrypt_SSL_Certificates_with_Azure_Automation.pdf) is a very detailed steps to getting this done. 
+
+
