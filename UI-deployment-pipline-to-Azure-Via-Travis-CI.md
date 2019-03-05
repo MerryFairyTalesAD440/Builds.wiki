@@ -1,6 +1,34 @@
-## Travis YML
+## Travis.YML
 
-![](https://i.imgur.com/jUyDYM6.jpg)
+'''
+language: node_js
+node_js: stable
+sudo: required
+dist: trusty
+install:
+  - npm cache verify
+  - npm install
+stages:
+  - test
+  - name: deployDev
+    if: branch = develop
+  - name: deployMaster
+    if: branch = master
+jobs:
+  include:
+    - stage: test
+      script: 
+      - npm run test:unit
+    - stage: deployDev
+      script:
+      - npm run build
+      - node travisCi/uploadDev.js
+    - stage: deployMaster
+      script:
+      - npm run build
+      - node travisCi/uploadMaster.js
+'''
+
 
 I have configured a UI branch to run tests on Travis CI and create a production build of the vue site. Afterward Travis CI uploads the files to an azure storage blob storage container that can be accessed as a static website.
 
