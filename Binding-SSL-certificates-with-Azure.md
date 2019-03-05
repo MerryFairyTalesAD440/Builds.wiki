@@ -53,6 +53,15 @@ Update Application Settings - set this to True
         
 You will enter this information in the site extension configuration settings, once all of the information is entered and is correct you can now bind your certificate.  Go to your custom domain (that you registered previously) and you should have an option to create and then (automatically) bind the SSL to the domain of your choosing!
 
+###Automating the renewal of SSL certificates using Azure
+
+Coming soon!!
+
+ 
+
+
+
+
 
 
 
