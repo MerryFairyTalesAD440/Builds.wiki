@@ -1,5 +1,5 @@
 ## Time Estimated: ~5 hours
-## Time Total: ~ 7 hours
+## Time Total: ~ 16 hours
 
 After many hours of figuring out how to create a Travis CI pipeline to Azure Functions, a breakthrough occurred when Clint found a .travis.yml configuration that actually enabled deploying to Azure Functions through Travis CI. 
 
@@ -43,7 +43,7 @@ The rests of the file contains duplicate information minus one change made to th
 
 Essentially what this file does is install a lot of resources in order to properly deploy to Azure web apps. We discovered you can access Azure Functions by deploying through Azure Web Apps. The deployment features will deploy to the proper Azure resource based on the branch being committed to in Github. The branch differentiation depends on the "site name" provided, which is the name of the target resource group. These values are securely stored in Travis CI's environmental variables, along with a username and password for the specific resource being targeted.
 
-Travis CI's documentation is frustratingly lacking with how to properly set up deployment to Azure Web Apps, and makes no mention to several key steps, which are mentioned in the above travis-co issues link.
+Travis CI's documentation is frustratingly lacking with how to properly set up deployment to Azure Web Apps, and makes no mention to several key steps, which are mentioned in the above travis-ci issues link. Most of the time spent on this task is from troubleshooting silent failures in deployment.
 
 The working .travis.yml file is currently in the develop branch and successfully deploying functions to Azure:
 https://github.com/MerryFairyTalesAD440/API/blob/develop/.travis.yml
