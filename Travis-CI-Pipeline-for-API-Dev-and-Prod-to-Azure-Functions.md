@@ -30,9 +30,11 @@ Also with in this section is the **before install** option.  As it states it wil
 
 Skip cleanup- This is set to True so that Travis CI will not reset our working directory and delete changes made during the build.
 
-Provider - Self exclamatory, the provider of our services which in this case is Azure web apps
+Provider - The provider labeled as "script" is designated to tell Travis CI to run a custom script for deployment.
 
-Site - This tells it which site to deploy to. **Note** you will want to make this a variable as you may not want your site name to be visible in your Travis configuration file.  In this instance we used Travis configuration to label our site as the variable _AZURE_PROD_SITENAME_
+Script- This custom script was painstakingly found to deal with a bug we came across in Travis CI, wherein upon deploying through Travis CI, the application will be deployed in a headless mode, resulting in a silent failure error stating: "HEAD detached at {most recent commit}, nothing to commit, working tree clean" The resulting script is a workaround for this that fetches and push the head of the associated repo to the specified resource using User Credentials and the name of the resource concatenated with the basic Azure URL for the Functions App. For the develop branch, the variables are identified as follows: AZURE_WA_USERNAME and AZURE_WA_PASSWORD are the User Credentials, and AZURE_DEV_SITENAME references the resource.
+
+The solution was found at this issue: https://github.com/travis-ci/travis-ci/issues/9914
 
 On- This tells it where to deploy on in our case we specified another sub section **branch** since we are using github for deployment, we then set the branch to master.  This is the branch it will deploy from.
 
@@ -41,4 +43,7 @@ The rests of the file contains duplicate information minus one change made to th
 
 Essentially what this file does is install a lot of resources in order to properly deploy to Azure web apps. We discovered you can access Azure Functions by deploying through Azure Web Apps. The deployment features will deploy to the proper Azure resource based on the branch being committed to in Github. The branch differentiation depends on the "site name" provided, which is the name of the target resource group. These values are securely stored in Travis CI's environmental variables, along with a username and password for the specific resource being targeted.
 
-The tentative "final" .travis.yml file is in my branch here: https://github.com/MerryFairyTalesAD440/API/blob/ryan_travis_ci/.travis.yml
+Travis CI's documentation is frustratingly lacking with how to properly set up deployment to Azure Web Apps, and makes no mention to several key steps, which are mentioned in the above travis-co issues link.
+
+The working .travis.yml file is currently in the develop branch and successfully deploying functions to Azure:
+https://github.com/MerryFairyTalesAD440/API/blob/develop/.travis.yml
