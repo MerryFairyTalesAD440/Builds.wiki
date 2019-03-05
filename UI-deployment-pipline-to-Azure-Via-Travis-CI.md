@@ -1,6 +1,6 @@
 ## Travis.YML
 
-'''
+```
 language: node_js
 node_js: stable
 sudo: required
@@ -27,10 +27,9 @@ jobs:
       script:
       - npm run build
       - node travisCi/uploadMaster.js
-'''
+```
 
-
-I have configured a UI branch to run tests on Travis CI and create a production build of the vue site. Afterward Travis CI uploads the files to an azure storage blob storage container that can be accessed as a static website.
+I have configured a UI branch to run tests on Travis CI and create a production build of the vue site. Afterward Travis CI uploads the files to an azure storage blob storage container that can be accessed as a static website. What storage account the files get saved to is conditional on what branch is being updated. The only branches that upload to a storage account are Develop and Master.
 
 ## Travis Ci Output
 
