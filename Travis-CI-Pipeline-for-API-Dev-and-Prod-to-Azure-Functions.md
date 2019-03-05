@@ -1,5 +1,5 @@
 ## Time Estimated: ~5 hours
-## Time Total: ~ 16 hours
+## Time Total: ~ 14 hours
 
 After many hours of figuring out how to create a Travis CI pipeline to Azure Functions, a breakthrough occurred when Clint found a .travis.yml configuration that actually enabled deploying to Azure Functions through Travis CI. 
 
