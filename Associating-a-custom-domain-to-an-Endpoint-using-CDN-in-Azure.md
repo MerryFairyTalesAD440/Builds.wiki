@@ -1,6 +1,6 @@
 #Binding Static web pages stored in Blobs in Azure with custom domains
 
-Note: before all of this you must have a DNS!  Please see ([here] (https://github.com/MerryFairyTalesAD440/Builds/wiki/Binding-SSL-certificates-with-Azure)) for more information.
+Note: before all of this you must have a DNS!  Please see [here](https://github.com/MerryFairyTalesAD440/Builds/wiki/Binding-SSL-certificates-with-Azure) for more information.
 
 In our instance we are unable to bind a custom domain to our static web page because the page is called via an azure function and the code for it is stored in a blob.  See ([this] (https://docs.microsoft.com/en-us/azure/storage/blobs/storage-blob-static-website)) documentation from Azure for more information.  In order to bind an SSL cert to our page then we must use the CDN (content delivery network).  See ([this] (https://docs.microsoft.com/en-us/azure/storage/blobs/storage-https-custom-domain-cdn)) from Azure.
 
