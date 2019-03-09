@@ -1,4 +1,4 @@
-#Binding Static web pages stored in Blobs in Azure with custom domains
+# Binding Static web pages stored in Blobs in Azure with custom domains
 
 Note: before all of this you must have a DNS!  Please see [here](https://github.com/MerryFairyTalesAD440/Builds/wiki/Binding-SSL-certificates-with-Azure) for more information.
 
